@@ -42,4 +42,5 @@ After this operation, 265 MB of additional disk space will be used.
 - nearly half of packages that the build depends on, and
 - less than 1/3 of disk space it requires.
 
-I love my emacs-traditional, 😀
+I love my emacs-traditional, 😀  
+It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa)
