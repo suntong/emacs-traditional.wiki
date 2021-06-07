@@ -38,9 +38,9 @@ Need to get 60.7 MB of archives.
 After this operation, 265 MB of additional disk space will be used.
 ```
 
-429 packages in 941 MB, vs, 220 packages in 265 MB, that's
+**429** packages in **941** MB, vs, **220** packages in **265** MB, that's
 
 - nearly half of packages that the build depends on, and
-- less than 1/3 of disk space required.
+- less than 1/3 of disk space it requires.
 
 I love my emacs-traditional, 😀
