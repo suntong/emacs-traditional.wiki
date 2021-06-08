@@ -11,6 +11,21 @@ Check out more on [what emacs-traditional can offer](https://sfxpt.wordpress.com
 This recipe will build emacs from its latest stable version, currently 27.2. It is adapted from the Official Ubuntu Emacs Daily Snapshot Recipe at
 https://code.launchpad.net/~ubuntu-elisp/+recipe/emacs-daily
 
+## Bonus
+
+Quote from the [emacs-daily recipe](https://code.launchpad.net/~ubuntu-elisp/+recipe/emacs-daily)
+
+> On the plus side, package.el works *excellently* and most of the packages you might want to install should be available either from MELPA or Marmalade or similar. In general, if you are using these snapshots you will want to `M-x package-install foo` rather than `apt-get install foo`.
+
+What it really means to you is that, you don't need to 
+
+- wait until somebody to package a Debian elisp modules before you can make use of it, or 
+- wait for them to update elisp modules before you can upgrade. 
+
+Installing and upgrading directly from MELPA live is all that you need.
+
+Try it, and you'll love it.
+
 ## The trim-down impact
 
 If you have looked at the build dependencies that I removed from build rule, it doesn't seems to be much has been removed. However, look at the real impact. 
