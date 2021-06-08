@@ -57,5 +57,9 @@ After this operation, 265 MB of additional disk space will be used.
 - nearly half of packages that the build depends on, and
 - less than 1/3 of disk space it requires.
 
+Moreover, I deleted all unnecessary files/dirs using my extra build rules so that  
+the finished package dropped from [**28.9** MiB](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa/+sourcepub/12481288/+listing-archive-extra) to less than half -- [**14.2** MiB](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa/+build/21674398)!
+
+
 I love my emacs-traditional, 😀  
 It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa)
