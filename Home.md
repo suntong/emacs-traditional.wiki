@@ -65,7 +65,7 @@ I love my emacs-traditional, 😀
 It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa)
 
 
-**PS. **
+**PS.**
 
 Need to delete old build so the above logs might be gone. So here is the screenshot to preserve the package size:
 
