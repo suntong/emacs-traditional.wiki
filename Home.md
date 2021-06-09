@@ -67,12 +67,4 @@ It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net
 
 **PS.**
 
-Need to delete old builds so the above logs might be gone (because my new builds are rejected, with the reason of _`Version older than that in the archive. 0~20210609~ubuntu21.04.1 <= 0~202106080104~ubuntu21.04.1`_). So here is the screenshot to preserve the package size:
-
-[**28.9** MiB](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa/+sourcepub/12481288/+listing-archive-extra):
-
-[![2021-06-09-18-13-51-Clipboard.png](https://i.postimg.cc/XvPwYD4S/2021-06-09-18-13-51-Clipboard.png)](https://postimg.cc/XZwZ2LrQ)
-
-[**14.2** MiB](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa/+build/21674398)
-
-[![2021-06-09-18-15-54-amd64-build-of-emacs-traditional-0-202106082200-ubuntu20-04-1-The-Cave-of-Mont.png](https://i.postimg.cc/XvrCmcF2/2021-06-09-18-15-54-amd64-build-of-emacs-traditional-0-202106082200-ubuntu20-04-1-The-Cave-of-Mont.png)](https://postimg.cc/1gZXNFv6)
+Need to delete old builds (because my new builds are rejected, with the reason of _`Version older than that in the archive. 0~20210609~ubuntu21.04.1 <= 0~202106080104~ubuntu21.04.1`_). So in case the above build logs are gone, I've kept the screenshots to preserve the package size log, which can be found [here](https://github.com/suntong/emacs-traditional/wiki/Home/1e893c076c905f3586b397104dad839b48200917)
