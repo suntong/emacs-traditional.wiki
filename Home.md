@@ -67,7 +67,7 @@ It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net
 
 **PS.**
 
-Need to delete old builds so the above logs might be gone (because my new builds are rejected, with the reason of _"Version older than that in the archive. 0~20210609~ubuntu21.04.1 <= 0~202106080104~ubuntu21.04.1"_). So here is the screenshot to preserve the package size:
+Need to delete old builds so the above logs might be gone (because my new builds are rejected, with the reason of _`Version older than that in the archive. 0~20210609~ubuntu21.04.1 <= 0~202106080104~ubuntu21.04.1`_). So here is the screenshot to preserve the package size:
 
 [**28.9** MiB](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa/+sourcepub/12481288/+listing-archive-extra):
 
