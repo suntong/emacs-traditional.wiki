@@ -68,4 +68,9 @@ It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net
 PS. Need to delete old build so the above logs might be gone. So here is the screenshot to preserve the package size:
 
 [**28.9** MiB](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa/+sourcepub/12481288/+listing-archive-extra):
+
 [![2021-06-09-18-13-51-Clipboard.png](https://i.postimg.cc/XvPwYD4S/2021-06-09-18-13-51-Clipboard.png)](https://postimg.cc/XZwZ2LrQ)
+
+[**14.2** MiB](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa/+build/21674398)
+
+[![2021-06-09-18-15-54-amd64-build-of-emacs-traditional-0-202106082200-ubuntu20-04-1-The-Cave-of-Mont.png](https://i.postimg.cc/XvrCmcF2/2021-06-09-18-15-54-amd64-build-of-emacs-traditional-0-202106082200-ubuntu20-04-1-The-Cave-of-Mont.png)](https://postimg.cc/1gZXNFv6)
