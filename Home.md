@@ -1,4 +1,4 @@
-## About the emacs-traditional package
+## emacs-traditional - the smallest emacs package on earth
 
 The `emacs-traditional` is built with `emacs`' traditional flavor. i.e., the original X11-Motif look and feel, with no bell and whistles entangled.
 
