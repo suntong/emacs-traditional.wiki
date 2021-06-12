@@ -24,7 +24,7 @@ What it really means to you is that, you don't need to
 - wait until somebody to package a Debian elisp modules before you can make use of it, or 
 - wait for them to update elisp modules before you can upgrade. 
 
-Installing and upgrading directly from MELPA _live_ is all that you need.
+]Installing and upgrading directly from MELPA _live_](https://github.com/suntong/emacs.d) is all that you need.
 
 Try it, and you'll love it.
 
