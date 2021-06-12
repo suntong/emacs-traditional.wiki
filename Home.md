@@ -8,7 +8,7 @@ The `emacs-traditional` is built with `emacs`' traditional flavor. i.e., the ori
 
 Check out more on [what emacs-traditional can offer](https://sfxpt.wordpress.com/2014/12/13/bring-back-the-traditional-emacs/).
 
-This recipe will build emacs from its latest stable version, currently 27.2. It is adapted from the Official Ubuntu Emacs Daily Snapshot Recipe at
+This recipe will build emacs from its latest stable version, currently 27.2. It is daily build and is adapted from the Official Ubuntu Emacs Daily Snapshot Recipe at
 https://code.launchpad.net/~ubuntu-elisp/+recipe/emacs-daily
 
 ## Bonus
