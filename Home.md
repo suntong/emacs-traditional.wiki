@@ -64,6 +64,23 @@ the finished package dropped from [**28.9** MiB](https://code.launchpad.net/~sun
 I love my emacs-traditional, 😀  
 It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa)
 
+## Using emacs-traditional under Debian (Bullseye)
+
+To use emacs-traditional under Debian, run as `root`:
+
+```sh
+apt-get -y install ca-certificates dirmngr gpg gpg-agent
+
+echo 'deb http://ppa.launchpad.net/suntong001/ppa/ubuntu focal main' | tee /etc/apt/sources.list.d/suntong001-ubuntu-ppa.list
+chmod 644 /etc/apt/sources.list.d/suntong001-ubuntu-ppa.list
+apt-key adv --keyserver hkp://pool.sks-keyservers.net:80 --recv-keys 0043AF7D364EC673
+
+apt-get -y update
+apt-cache policy emacs-traditional
+apt-get install -y emacs-traditional
+```
+
+I tested it myself and it is working fine.
 
 **PS.**
 
