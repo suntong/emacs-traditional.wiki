@@ -72,3 +72,7 @@ On graphical displays, Emacs normally makes a scroll bar at the left of each E
 You can use `Mouse-2` (normally, the middle button) in the scroll bar to move or drag the inner box up and down. If you move it to the top of the scroll bar, you see the top of the buffer. If you move it to the bottom of the scroll bar, you see the bottom of the buffer.
 
 The left and right buttons in the scroll bar scroll by controlled increments. `Mouse-1` (normally, the left button) moves the line at the level where you click up to the top of the window. `Mouse-3` (normally, the right button) moves the line at the top of the window down to the level where you click. By clicking repeatedly in the same place, you can scroll by the same distance over and over.
+
+## Where is it available?
+
+It is available in [Emacs Traditional](https://github.com/suntong/emacs-traditional/wiki/).
