@@ -54,10 +54,21 @@ in 1986, but apparently the value of this style has been lost
 > Can this be corrected within emacs? Or will gnome or linux need modification? :confused:
 
 
-
 ## How it works?
 
 [![Emacs-Traditional-Precise-Scrolling.gif](https://i.postimg.cc/CMCQw0Dk/Emacs-Traditional-Precise-Scrolling.gif)](https://youtu.be/9PeNEcoU0EU)
 
 Here is the [video version of the above screencast](https://youtu.be/9PeNEcoU0EU).
 
+
+## How the GNU Emacs Manual describes it officially​​​​​​​?
+
+The following is the GNU Emacs Manual version as of 12 Oct 2007:
+
+### Scroll Bars
+
+On graphical displays, Emacs normally makes a scroll bar at the left of each Emacs window. The scroll bar runs the height of the window, and shows a moving rectangular inner box which represents the portion of the buffer currently displayed. The entire height of the scroll bar represents the entire length of the buffer.
+
+You can use `Mouse-2` (normally, the middle button) in the scroll bar to move or drag the inner box up and down. If you move it to the top of the scroll bar, you see the top of the buffer. If you move it to the bottom of the scroll bar, you see the bottom of the buffer.
+
+The left and right buttons in the scroll bar scroll by controlled increments. `Mouse-1` (normally, the left button) moves the line at the level where you click up to the top of the window. `Mouse-3` (normally, the right button) moves the line at the top of the window down to the level where you click. By clicking repeatedly in the same place, you can scroll by the same distance over and over.
