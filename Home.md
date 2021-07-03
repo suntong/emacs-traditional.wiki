@@ -66,7 +66,7 @@ the finished package dropped from [**28.9** MiB](https://code.launchpad.net/~sun
 I love my emacs-traditional, 😀  
 It is available at [my PPA, The Cave of Monte Cristo](https://code.launchpad.net/~suntong001/+archive/ubuntu/ppa)
 
-## Using emacs-traditional under Debian (Bullseye)
+## Using emacs-traditional under Debian (Bullseye, or sid)
 
 To use emacs-traditional under Debian, run as `root`:
 
