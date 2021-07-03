@@ -75,4 +75,5 @@ The left and right buttons in the scroll bar scroll by controlled increments. `
 
 ## Where is it available?
 
-It is available in [Emacs Traditional](https://github.com/suntong/emacs-traditional/wiki/).
+- The pre-build binary package is available in [Emacs Traditional](https://github.com/suntong/emacs-traditional/wiki/).
+- If you want to practice scrolling with my above file, it's available at [Emacs Traditional Precise Scrolling.md](https://gist.github.com/suntong/419dd59203619081f8ccc5421d0d97f4)
