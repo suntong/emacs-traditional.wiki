@@ -4,7 +4,7 @@ The `emacs-traditional` is built with `emacs`' traditional flavor. i.e., the ori
 
 - Do you frown upon the 800+ Megs of disk space the installed Emacs takes?
 - Do you know that with the gigantic list of libraries that Emacs depends on, your Emacs is capable to be used as a picture-viewer, and music-player?
-- Do you hate the Windows-like GTK-scrollbar and wish to use back the precise-locating xterm's one?
+- Do you hate the Windows-like GTK-scrollbar and wish to use back the [Precise Scrolling](https://github.com/suntong/emacs-traditional/wiki/Emacs-Traditional-Precise-Scrolling) like xterm's?
 
 Check out more on [what emacs-traditional can offer](https://sfxpt.wordpress.com/2014/12/13/bring-back-the-traditional-emacs/).
 
