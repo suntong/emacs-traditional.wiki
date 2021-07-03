@@ -1,3 +1,5 @@
+## What's improved?
+
 Are you one of the die-hard Emacs users that start your Emacs with:
 
 ```el
@@ -8,7 +10,52 @@ Are you one of the die-hard Emacs users that start your Emacs with:
 
 Well, you don't have to now, if you use [Emacs Traditional](https://github.com/suntong/emacs-traditional/wiki/), because it does not have the menu-bar or tool-bar mode built in at all. 
 
-And most importantly, it brings back the traditional "Precise Scrolling", as I call it:
+And most importantly, it brings back the traditional "Precise Scrolling", as I call it. 
+
+## What is it?
+
+First of all, what is this "Precise Scrolling"?
+
+Here is how people describe (and miss) it:
+
+[wdc on 2003-07-08 reporting to redhat](https://bugzilla.redhat.com/show_bug.cgi?id=98806):
+
+> We just went to Red Hat 9.0, and I noticed that the behavior of scrollbars changed.
+> 
+> The old (and documented within emacs) behavior is:
+> 
+> Left mouse click: scroll the line next to the scroll bar mouse position to the top
+of the window.
+> 
+> Right mouse click: scroll the top line down to the location of the scroll bar
+mouse click.
+> 
+> . . .
+> 
+> I am REALLY disheartened that somehow Emacs would end up becoming infected by
+the bad Microsoft-style scrollbar behavior.  Ideally, I'd be able to tell ALL my
+scrollbars to behave the way the Emacs scrollbars USED to.  CMU got this right
+in 1986, but apparently the value of this style has been lost
+> 
+> Does anyone know how to fix this?
+
+
+[soborobo on April 22nd, 2010 in ubuntuforums]():
+
+> Scrolling is all messed up in emacs!   
+> . . . 
+> 
+> Correct scrolling activity in a window:
+> 
+> A left-click in the scroll-bar will scroll down the window the amount relative to the top of the visible window port. So, if you click near the bottom of the scroll-bar the window scrolls down one page! If you do the same near the top of the scroll-bar then only a few lines are scrolled down.
+> 
+> A right-click in the scroll bar currently does nothing! :mad: Its operation should be the opposite of the left-click, basically scrolling up the window port based on where in the scroll-bar it is activated. If you scrolled down with a left-click, then a right-click at the exact same position will return the window to the same position that it was at before that initial left-click!
+> 
+> Can this be corrected within emacs? Or will gnome or linux need modification? :confused:
+
+
+
+## How it works?
 
 [![Emacs-Traditional-Precise-Scrolling.gif](https://i.postimg.cc/CMCQw0Dk/Emacs-Traditional-Precise-Scrolling.gif)](https://youtu.be/9PeNEcoU0EU)
 
