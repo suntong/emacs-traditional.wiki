@@ -10,5 +10,5 @@ Well, you don't have to now, if you use [Emacs Traditional](https://github.com/s
 
 And most importantly, it brings back the traditional "Precise Scrolling", as I call it:
 
-[![Emacs-Traditional-Precise-Scrolling.gif](https://i.postimg.cc/CMCQw0Dk/Emacs-Traditional-Precise-Scrolling.gif)](https://postimg.cc/t7T5zLB4)
+[![Emacs-Traditional-Precise-Scrolling.gif](https://i.postimg.cc/CMCQw0Dk/Emacs-Traditional-Precise-Scrolling.gif)](https://www.youtube.com/watch?v=9PeNEcoU0EU)
 
