@@ -40,7 +40,7 @@ in 1986, but apparently the value of this style has been lost
 > Does anyone know how to fix this?
 
 
-[soborobo on April 22nd, 2010 in ubuntuforums]():
+[soborobo on April 22nd, 2010 in ubuntuforums](https://ubuntuforums.org/archive/index.php/t-1459954.html):
 
 > Scrolling is all messed up in emacs!   
 > . . . 
