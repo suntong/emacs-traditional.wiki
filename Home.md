@@ -2,7 +2,7 @@
 
 The `emacs-traditional` is built with `emacs`' traditional flavor. i.e., the original X11-Motif look and feel, with no bell and whistles entangled.
 
-- Do you frown upon the 800+ Megs of disk space the installed Emacs takes?
+- Have you ever tried to put your favorite editor `emacs` into live-CD? I did, thus I know it'll need 800+ Megs of extra disk space, and it has been a forever journey for me to look into `emacs` alternative in my live-CD.
 - Do you know that with the gigantic list of libraries that Emacs depends on, your Emacs is capable to be used as a picture-viewer, and music-player?
 - Do you hate the Windows-like GTK-scrollbar and wish to use back the [Precise Scrolling](https://github.com/suntong/emacs-traditional/wiki/Emacs-Traditional-Precise-Scrolling) like xterm's?
 
